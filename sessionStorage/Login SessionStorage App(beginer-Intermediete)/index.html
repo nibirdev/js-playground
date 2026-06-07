@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Session Login System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Session Login System</h1>
+
+        <!-- LOGIN PAGE -->
+
+        <div id="loginPage">
+
+            <input type="text" id="username" placeholder="Enter Username">
+
+            <button id="loginBtn">Login</button>
+
+        </div>
+
+
+        <!-- DASHBOARD -->
+
+        <div id="dashboard">
+
+            <h2 id="welcome"></h2>
+
+            <p id="lastLogin"></p>
+
+            <p class="timer">
+                Auto logout in: <span id="countdown">03:00</span>
+            </p>
+
+            <button id="logoutBtn">Logout</button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

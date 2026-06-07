@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>SessionStorage Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>SessionStorage Dashboard</h1>
+
+    <!-- LOGIN -->
+
+    <div class="box">
+
+        <h2>Login</h2>
+
+        <input type="text" id="username" placeholder="Enter Username">
+
+        <button id="loginBtn">Login</button>
+
+        <p id="welcome"></p>
+
+    </div>
+
+
+    <!-- THEME -->
+
+    <div class="box">
+
+        <h2>Theme</h2>
+
+        <button id="darkBtn">Dark Mode</button>
+        <button id="lightBtn">Light Mode</button>
+
+    </div>
+
+
+    <!-- MULTI STEP FORM -->
+
+    <div class="box">
+
+        <h2>Multi Step Form</h2>
+
+        <div id="step1">
+
+            <input type="text" id="name" placeholder="Enter Name">
+
+            <button id="nextBtn">Next</button>
+
+        </div>
+
+
+        <div id="step2">
+
+            <input type="email" id="email" placeholder="Enter Email">
+
+            <button id="submitBtn">Submit</button>
+
+        </div>
+
+        <p id="status"></p>
+
+    </div>
+
+
+    <!-- API CACHE -->
+
+    <div class="box">
+
+        <h2>API Cache</h2>
+
+        <button id="loadPosts">Load Posts</button>
+
+        <ul id="postList"></ul>
+
+    </div>
+
+
+    <!-- CART -->
+
+    <div class="box">
+
+        <h2>Cart</h2>
+
+        <button id="addCart">Add Product</button>
+
+        <p>Items in cart: <span id="cartCount">0</span></p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

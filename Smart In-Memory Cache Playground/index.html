@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Cache Playground</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Smart Cache Playground</h1>
+
+        <button id="fetchBtn">Fetch Posts</button>
+        <button id="deleteBtn">Delete Cache</button>
+        <button id="clearBtn">Clear All Cache</button>
+
+        <div class="stats">
+            <p>Cache Hits: <span id="hits">0</span></p>
+            <p>Cache Misses: <span id="misses">0</span></p>
+            <p>Status: <span id="status">Waiting...</span></p>
+        </div>
+
+        <div id="output"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="login section">
+            <h2>Login</h2>
+            <input type="text" id="username" placeholder="Enter username">
+            <div class="welcome" id="welcome"></div>
+            <button class="submit" id="button" onclick="submitLogin()">Submit</button>
+        </div>
+        <div class="theme section">
+            <h2>Theme</h2>
+            <div class="theme-button-section">
+                <button id="darkBtn">Dark Mode</button>
+                <button id="lightBtn">Light Mode</button>
+            </div>
+        </div>
+        <div class="form-1 section" id="form-1">
+            <h2>Multi-Step Form</h2>
+            <div class="">
+                <label for="name">Name</label>
+                <input type="text" id="formName" placeholder="Enter username">
+                <button id="next" onclick="nextForm()">Next</button>
+            </div>
+        </div>
+        <div class="form-2 section" id="form-2">
+            <h2>Multi-Step Form</h2>
+            <div class="">
+                <label for="email">Email*</label>
+                <input type="text" id="formEmail" placeholder="Enter Email Address" required>
+                <button id="" onclick="submitForm()">Submit</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

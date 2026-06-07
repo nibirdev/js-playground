@@ -1,0 +1,17 @@
+body {
+  font-family: Arial;
+  padding: 40px;
+}
+
+.dark {
+  background: black;
+  color: white;
+}
+
+#cookieBanner {
+  position: fixed;
+  bottom: 0;
+  background: #eee;
+  padding: 20px;
+  width: 100%;
+}

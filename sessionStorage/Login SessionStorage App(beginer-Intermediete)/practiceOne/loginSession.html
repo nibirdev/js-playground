@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="loginSession.css">
+</head>
+
+<body>
+    <div class="page" id="page">
+        <h2>Login Page</h2>
+        <input type="text" id="email" placeholder="Enter Your name">
+        <button id="login">Login</button>
+
+    </div>
+    <div class="dpage" id="dpage">
+        <h2>Dashboard Page</h2>
+        <div class="welcome" id="welcome"></div>
+        <div class="timeEffect">
+            <button>Click</button>
+            <button>Time Remaining To Logout: <span id="timer">00:00</span> </button>
+        </div>
+        <button onclick="logout()">Logout</button>
+
+
+    </div>
+    <script src="loginSession.js"></script>
+</body>
+
+</html>
